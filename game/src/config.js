@@ -1,0 +1,5 @@
+export const WIDTH=1280, HEIGHT=800;
+export const COLORS=['#75ded5','#e3b879','#97b9ff','#d99adf','#8cc3b1'];
+export const NAMES=['Hearth','Morrow','Ilex','Vesper','Pale Choir','Serein','Lacuna','Oriel','Cinderwake','Nacre','Threnody','Stillwater','Asterfall','Kestrel','Vellum','Iskra','Hollow Tide','Solace','Eidolon','Viridian','Low Lantern','Orison','Sable','Lumen','Glasswake','Far Orchard','Halcyon','Duskwell','Mneme','The Loom','Amaranth','Fallow','Noctilucent','Silver Rest','Hush','Undertow','Anther','Last Light','Elsewhere','Quietus'];
+export const BIOMES=['TIDAL OCEAN','AMBER DESERT','GLACIAL SHELF','SPORE FOREST','BASALT GARDEN'];
+export const FINDS=[['Singing reefs','A living reef repeats the rhythm of our engines. It has been listening.'],['The buried observatory','Lenses beneath the dunes still track a star that no longer exists.'],['Memory in the ice','Bubbles hold a sky from a million years ago. Meltwater replenishes our tanks.'],['The breathing forest','Every tree exhales at once. For a moment, the entire valley is one lung.'],['A garden of glass','Volcanic needles ring like bells. No wind reaches this sheltered crater.']];

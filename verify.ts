@@ -1,0 +1,11 @@
+import {readFileSync,statSync,readdirSync} from 'node:fs';
+import assert from 'node:assert/strict';
+import {buildDossier} from './vendor/makefun-game.ts';
+const caps={text_max_bytes:163840,screenshots:{max:4,max_bytes:262144},game_max_files:993,game_max_bytes:50331648,game_path_max_bytes:1000};
+const bytes=readFileSync('out/dossier.json','utf8');
+assert.ok(Buffer.from(bytes).equals(Buffer.from(buildDossier('out',caps))), 'dossier bytes must match');
+const dossier=JSON.parse(bytes);
+for(const file of ['index.html','src/main.js','src/world.js','src/render.js','src/input.js','src/shots.js'])assert.ok(dossier.text.includes(file));
+assert.equal(dossier.images.length,4);
+console.log('PASS: dossier byte-identical to buildDossier; 4 images; game source files listed; '+Buffer.byteLength(bytes)+' bytes.');
+for(const file of readdirSync('screenshots'))console.log('screenshots/'+file,statSync('screenshots/'+file).size+' bytes');
